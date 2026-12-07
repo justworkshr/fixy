@@ -1,0 +1,4 @@
+# Default code owners for this repository.
+# Proposed by Security/IAM. Infra will review. Adjust to the correct owning team(s) before merging.
+# LOW CONFIDENCE: defaulted to infra.
+* @justworkshr/infra
